@@ -1,0 +1,42 @@
+node_modules
+# Keep environment variables out of version control
+.env
+
+/src/generated/prisma
+
+# Vendor dependencies (Composer)
+/vendor/
+
+# Log files
+*.log
+error.log
+status_debug.log
+opac_journal_import.log
+
+# Temporary / cache
+/tmp/
+/cache/
+*.cache
+
+# QR & barcode generated images (optional – you may want to keep these)
+/qr_codes/
+/barcodes/
+
+# Uploaded Excel files (if any)
+*.xlsx
+*.xls
+
+# Environment / config with sensitive data
+config.php
+.env
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# IDE folders
+.vscode/
+.idea/
+
+# Composer lock (optional – keep if you want to track exact versions)
+# composer.lock
